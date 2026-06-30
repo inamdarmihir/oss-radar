@@ -1,0 +1,35 @@
+{
+  "name": "oss-radar",
+  "version": "0.0.0",
+  "type": "module",
+  "imports": {
+    "#*": "./agent/*",
+    "#evals/*": "./evals/*"
+  },
+  "scripts": {
+    "build": "eve build",
+    "dev": "eve dev",
+    "start": "eve start",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^4.0.4",
+    "@qdrant/js-client-rest": "^1.18.0",
+    "@vercel/connect": "0.2.2",
+    "ai": "^7.0.0",
+    "eve": "^0.17.1",
+    "uuid": "^11.0.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/json-schema": "^7.0.15",
+    "@types/node": "^24.13.2",
+    "typescript": "7.0.1-rc"
+  },
+  "overrides": {
+    "ai": "^7.0.0"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}
